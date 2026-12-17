@@ -1,0 +1,9 @@
+{
+  "name": "flowers-that-never-wilt",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A self-contained interactive 3D particle bouquet",
+  "type": "module",
+  "scripts": { "start": "node serve.mjs" },
+  "engines": { "node": ">=18" }
+}
